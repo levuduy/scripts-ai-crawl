@@ -1,0 +1,20 @@
+{
+  "name": "sport-versus-batch-crawler",
+  "version": "1.0.0",
+  "description": "Batch processing script to crawl cricket player stats from SportMonks API for 200K+ keyword comparisons",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node index.js --dry-run"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "csv-parser": "^3.0.0",
+    "dotenv": "^16.4.0",
+    "p-limit": "^3.1.0"
+  },
+  "devDependencies": {
+    "@ljharb/tsconfig": "^0.3.2",
+    "typescript": "^7.0.2"
+  }
+}

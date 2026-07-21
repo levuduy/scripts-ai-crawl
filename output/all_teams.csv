@@ -1,0 +1,288 @@
+id,name,national_team,country_id
+1,Pakistan,true,190324
+2,Chennai Super Kings,false,153732
+3,Delhi Capitals,false,153732
+4,Punjab Kings,false,153732
+5,Kolkata Knight Riders,false,153732
+6,Mumbai Indians,false,153732
+7,Rajasthan Royals,false,153732
+8,Royal Challengers Bengaluru,false,153732
+9,Sunrisers Hyderabad,false,153732
+10,India,true,190324
+11,Islamabad United,false,52126
+12,Karachi Kings,false,52126
+13,Lahore Qalandars,false,52126
+14,Multan Sultans,false,52126
+15,Peshawar Zalmi,false,52126
+16,Quetta Gladiators,false,52126
+17,Central Stags,false,2817
+18,Wellington Firebirds,false,2817
+19,Canterbury Kings,false,2817
+20,Auckland Aces,false,2817
+21,Northern Brave,false,2817
+22,Otago Volts,false,2817
+23,Comilla Victorians,false,155043
+24,Dhaka Capitals,false,155043
+25,Khulna Tigers,false,155043
+26,Rangpur Riders,false,155043
+27,Sylhet Titans,false,155043
+28,Rajshahi Warriors,false,155043
+29,Chittagong Vikings,false,155043
+36,Australia,true,190324
+37,Bangladesh,true,190324
+38,England,true,190324
+39,Sri Lanka,true,190324
+40,South Africa,true,190324
+41,Zimbabwe,true,190324
+42,New Zealand,true,190324
+43,West Indies,true,190324
+44,Scotland,true,190324
+45,United Arab Emirates,true,190324
+46,Afghanistan,true,190324
+47,Adelaide Strikers,false,98
+48,Brisbane Heat,false,98
+49,Hobart Hurricanes,false,98
+50,Melbourne Renegades,false,98
+51,Melbourne Stars,false,98
+52,Perth Scorchers,false,98
+53,Sydney Sixers,false,98
+54,Sydney Thunder,false,98
+60,Titans,false,146
+61,Dolphins,false,146
+62,Cape Cobras,false,146
+63,Warriors,false,146
+64,Lions,false,146
+65,Knights,false,146
+66,Loughborough Lightning W,false,462
+67,Western Storm W,false,462
+68,Surrey Stars W,false,462
+69,Lancashire W,false,462
+70,Yorkshire Diamonds W,false,462
+71,Southern Vipers W,false,462
+72,England W,true,190324
+73,South Africa W,true,190324
+74,Sri Lanka W,true,190324
+75,West Indies W,true,190324
+76,Bangladesh W,true,190324
+77,Australia W,true,190324
+78,India W,true,190324
+79,New Zealand W,true,190324
+80,Pakistan W,true,190324
+81,Ireland W,true,190324
+82,Worcestershire,false,462
+83,Durham,false,462
+84,Lancashire,false,462
+85,Nottinghamshire,false,462
+86,Yorkshire,false,462
+87,Warwickshire,false,462
+88,Derbyshire,false,462
+89,Leicestershire,false,462
+90,Northamptonshire,false,462
+91,Somerset,false,462
+92,Kent,false,462
+93,Sussex,false,462
+94,Gloucestershire,false,462
+95,Surrey,false,462
+96,Glamorgan,false,462
+97,Essex,false,462
+98,Hampshire,false,462
+99,Middlesex,false,462
+100,Ireland,true,190324
+115,Hong Kong,true,64306
+122,Victoria,false,98
+140,Canada,true,190324
+143,Kenya,true,190324
+146,Netherlands,true,190324
+152,Nepal,true,190324
+155,Oman,true,190324
+158,Gujarat Lions,false,153732
+161,Rising Pune Supergiants,false,153732
+179,Fortune Barishal,false,155043
+194,Guyana Amazon Warriors,false,24143344
+272,USA,false,14566636
+293,Namibia,true,190324
+296,Papua New Guinea,true,190324
+302,Estonia,true,190324
+305,Spain,true,190324
+308,Malta,true,190324
+326,Germany,true,190324
+329,Italy,true,190324
+370,Belgium,true,190324
+373,ARCS Andheri,false,153732
+376,Triumph Knights MNE,false,153732
+379,NaMo Bandra Blasters,false,153732
+382,North Mumbai Panthers,false,153732
+385,MSC Maratha Royals,false,153732
+388,SoBo Mumbai Falcons,false,153732
+391,Aakash Tigers MWS,false,153732
+394,Eagle Thane Strikers,false,153732
+396,Jersey,true,190324
+399,Guernsey,true,190324
+402,Malaysia,true,190324
+405,Maldives,true,190324
+408,Thailand,true,190324
+414,Denmark,true,320
+417,Finland,true,1233
+420,Kuwait,true,21462
+423,Qatar,true,74505
+429,Singapore,true,99474
+456,Botswana,true,190324
+483,United States of America,true,190324
+486,Romania,true,190324
+489,Austria,true,190324
+492,Czech Republic,true,190324
+495,Luxembourg,true,190324
+498,Turkey,true,190324
+501,Russia,true,190324
+537,Nigeria,true,190324
+540,Thailand W,true,190324
+552,Vanuatu,true,190324
+558,Portugal,true,190324
+561,Gibraltar,true,190324
+654,Chattogram Royals,false,155043
+657,Desert Riders,false,74505
+660,Swift Gallopers,false,74505
+663,Falcon Hunters,false,74505
+666,Pearl Gladiators,false,74505
+669,Heat Stormers,false,74505
+672,Flying Oryx,false,74505
+678,Uganda,true,4125
+681,Pune Warriors,false,153732
+783,Helsinki Cricket Club,false,1233
+786,Vantaa Cricket Club,false,1233
+789,SKK Rapids,false,1233
+792,GYM Helsinki Gymkhana,false,1233
+795,Bengal Tigers CC,false,1233
+798,Hadley's Empire XI,false,1233
+801,Greater Helsinki Markhors,false,1233
+804,Finnish Pakistani Club,false,1233
+825,MTV Stallions,false,41
+828,PSV Hann Munden,false,41
+831,SC Europa,false,11
+834,KSV Kings,false,11
+861,SG Findorff,false,11
+864,VFB Fallersleben,false,11
+1065,Isle of Man,true,99474
+1092,Asian Latina CC,false,251
+1095,Roma Cricket Club,false,251
+1098,Kings XI Cricket Club,false,251
+1101,Jinnah Brescia CC,false,251
+1104,Bergamo Cricket Club,false,251
+1107,Brescia Cricket Club,false,251
+1110,Roma Capannelle CC,false,251
+1113,Rome Bangla Morning Sun,false,251
+1116,Janjua Brescia CC,false,251
+1119,Kent Lanka CC,false,251
+1152,Baneasa Cricket Club,false,155
+1155,Cluj Cricket Club,false,155
+1158,ICC Bucharest,false,155
+1161,United CC Bucharest,false,155
+1167,The Blaze W,false,462
+1194,Alvalade CC,false,20
+1197,Malo CC,false,20
+1200,Rosslo CC,false,20
+1203,Indian Royal CC,false,20
+1206,Oeiras CC,false,20
+1209,Amigos CC Ansiao,false,20
+1311,Bulgaria,true,190324
+1314,Champions XI,false,153732
+1317,Warriors XI,false,153732
+1320,Kings XI,false,153732
+1323,Legends XI,false,153732
+1326,Titans XI,false,153732
+1329,Chargers XI,false,153732
+1332,Bergamo United Cricket Club,false,251
+1335,Bologna Cricket Club,false,251
+1338,Defentas Sporting Club,false,251
+1341,Milan Kingsgrove,false,251
+1344,Padova Cricket Club,false,251
+1347,Royal Parma Cricket Club,false,251
+1350,Royal Roma Cricket Club,false,251
+1353,Venezia Cricket Club,false,251
+1410,Scotland W,true,190324
+1620,Zimbabwe W,true,190324
+1676,Baracca Prato,false,251
+1679,Pianoro,false,251
+1682,Cricket Stars,false,251
+1685,Royal Padova,false,251
+1688,Trentino Aquila,false,251
+1700,Fresh Tropical,false,251
+1712,Coimbra Knights,false,20
+1715,Gorkha XI,false,20
+1724,Cividate,false,251
+1829,Serbia,true,190324
+1838,Netherlands W,true,190324
+1847,Norway,true,190324
+1850,Sweden,true,99474
+1856,Hungary,true,41
+1862,ACC Bucharest,false,155
+1865,Bucharest Gladiators,false,155
+1880,France,true,190324
+1910,Friendship CC,false,20
+1913,Fighters CC,false,20
+1916,Wild Panthers,false,20
+1955,Cyprus,true,190324
+1958,Switzerland,true,190324
+1976,Gujarat Titans,false,153732
+1979,Lucknow Super Giants,false,153732
+2048,Malaysia W,true,190324
+2057,Bahrain,true,190324
+2060,Western Province,false,146
+2063,Rocks (Boland),false,146
+2066,North West Dragons,false,146
+2069,Brothers XI Portugal,false,20
+2072,Punjab CC Amadora,false,20
+2114,Lucca CC,false,251
+2117,Lucca United,false,251
+2141,Gamblers SC,false,20
+2144,Lisbon Capitals,false,20
+2153,Slovenia,true,190324
+2156,Croatia,true,190324
+2165,Dubai Capitals,false,2802
+2183,Indonesia,true,190324
+2186,Japan,true,190324
+2225,Desert Vipers,false,2802
+2237,United Arab Emirates W,true,190324
+2252,Rwanda,true,190324
+2255,Tanzania,true,190324
+2432,San Francisco Unicorns,false,3483
+2498,Nepal W,true,190324
+2507,Bucharest Super Kings,false,155
+2510,Bucharest Zalmi,false,155
+2513,Giarmata,false,155
+2516,UNEFS,false,155
+2519,Transylvania,false,155
+2522,Zinitis,false,155
+2597,KwaZulu-Natal Inland,false,146
+2600,Roma Gladiatori,false,251
+2627,Casilina,false,251
+2732,TBC,false,99474
+2809,Markhor Milano,false,251
+2812,Friends XI,false,251
+2815,Panjab,false,251
+2821,Italy W,true,190324
+2824,Hong Kong W,true,190324
+2827,Lankan Lions,false,155
+2839,Royal Eagles,false,155
+2898,Hampshire W,false,462
+2899,Somerset W,false,462
+2900,Surrey W,false,462
+2902,Yorkshire W,false,462
+2903,Essex W,false,462
+2904,Warwickshire W,false,462
+2905,Durham W,false,462
+2909,India Masters,false,99474
+2910,West Indies Masters,false,99474
+2911,South Africa Masters,false,99474
+2912,England Masters,false,99474
+2913,Sri Lanka Masters,false,99474
+2914,Australia Masters,false,99474
+2926,Lisbon Super Giants,false,20
+2927,Team Tigers Portugal,false,20
+2928,Werewolves CC,false,20
+2931,Bliss Warriors,false,155
+2932,Phoenix Cricket Club,false,155
+3052,Noakhali Express,false,155043
+3060,Hyderabad Kingsmen,false,52126
+3062,Rawalpindiz,false,52126
+3074,Perth Scorchers XI,false,98
